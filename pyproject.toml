@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-image-optimizer"
+version = "0.1.0"
+description = "Reusable Django middleware and utilities for optimizing uploaded images."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["Django>=4.2", "Pillow>=10.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["django_image_optimizer*"]
