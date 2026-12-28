@@ -44,7 +44,7 @@ jobs:
 
     environment:
       name: pypi
-      url: https://pypi.org/project/django-image-optimize/
+      url: https://pypi.org/project/django_image_optimize/
 
     permissions:
       id-token: write
